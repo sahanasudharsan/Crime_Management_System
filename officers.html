@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Officers</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">Crime Management System</h1>
+            <ul class="nav-links">
+                <li><a href="/login">Login</a></li>
+                <li><a href="/signup">Signup</a></li>
+                <li><a href="/crimes">Crimes</a></li>
+                <li><a href="/criminals">Criminals</a></li>
+                <li><a href="/officers" class="active">Officers</a></li>
+                <li><a href="/cases">Cases</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h2 class="section-title">Add New Officer</h2>
+        <form method="post" action="/add_officer" class="form">
+            <label>Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Rank:</label>
+            <input type="text" name="rank" required>
+
+            <button type="submit">Add Officer</button>
+        </form>
+
+        <h2 class="section-title">Existing Officers</h2>
+        <ul class="list">
+            {% for officer in officers %}
+                <li>
+                    <strong>{{ officer[1] }}</strong> - {{ officer[2] }}
+                    <a href="/delete_officer/{{ officer[0] }}" class="delete-link">Delete</a>
+                </li>
+            {% endfor %}
+        </ul>
+    </main>
+</body>
+</html>

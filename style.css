@@ -1,0 +1,154 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Global Body Styling */
+body, .home-body, .main-body {
+    background-color: #0a1d37; /* Navy Blue */
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #081a33;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+    color: #00bcd4;
+    text-decoration: underline;
+}
+
+/* Home Page Styling */
+.container h1 {
+    margin-bottom: 30px;
+    font-size: 2.8rem;
+}
+
+.links a {
+    text-decoration: none;
+    color: #00bcd4;
+    font-size: 1.2rem;
+    margin: 0 15px;
+    padding: 10px 20px;
+    border: 2px solid #00bcd4;
+    border-radius: 8px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.links a:hover {
+    background-color: #00bcd4;
+    color: #0a1d37;
+}
+
+/* Section Titles */
+.section-title {
+    font-size: 1.8rem;
+    margin: 30px 0 20px;
+    text-align: center;
+}
+
+/* Form Styling */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+    text-align: left;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.form label {
+    font-weight: bold;
+}
+
+.form input,
+.form select {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #007baf;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #0a1d37;
+}
+
+.form button {
+    padding: 10px;
+    background-color: #00bcd4;
+    color: #0a1d37;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+.form button:hover {
+    background-color: #0097a7;
+}
+
+/* List Display (Cases, Crimes, Criminals, etc.) */
+.case-list, .list {
+    list-style: none;
+    padding-left: 0;
+    text-align: left;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.case-list li, .list li {
+    background-color: #112b52;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+.delete-link {
+    color: #ff5252;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.delete-link:hover {
+    text-decoration: underline;
+}
